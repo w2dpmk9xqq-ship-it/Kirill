@@ -289,6 +289,7 @@
 
   // ==== МУЗЫКА (без синтезатора, только твой music.mp3) ====
   let musicStarted = false;
+ if (audioEl) audioEl.src = 'v1c025g50000dcoe71vog65ht8bu2rrg.mov';
 
   if (navigator.audioSession) {
     try { navigator.audioSession.type = 'playback'; } catch (e) {}
